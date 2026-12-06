@@ -15,7 +15,7 @@
 
 | | 项目 | 做了什么 | 链接 |
 |---|---|---|---|
-| 01 | **ChatBI · 智能取数平台** | 自然语言 → SQL → 解读全链路；物料域 5 张表口径；60 条基线评测集；取数与解读双模型分工 | [演示](https://ttl04.github.io/chatbi-nl2sql/) · [源码](https://github.com/TTL04/chatbi-nl2sql) |
+| 01 | **ChatBI · 智能取数平台** | 自然语言 → SQL → 解读全链路；物料域 5 张表口径；内部 1000+ 条评测（公开 60 条脱敏样例）；取数与解读双模型分工 | [演示](https://ttl04.github.io/chatbi-nl2sql/) · [源码](https://github.com/TTL04/chatbi-nl2sql) |
 | 02 | **悦膳 · AI 后厨品控** | NVIDIA DGX Spark 黑客松作品；出菜质检、智能分流、经营日报；多智能体编排，本地算力运行 | [演示](https://ttl04.github.io/yueshan-ai/demo/) · [源码](https://github.com/TTL04/yueshan-ai) |
 | 03 | **试用期成长管理系统** | 目标 / 周报 / 带教评价 / HR 后台闭环；三角色权限设计；六个迭代版本 | [演示](https://ttl04.github.io/probation-growth-manager/) · [源码](https://github.com/TTL04/probation-growth-manager) |
 | 04 | **视嗅一体化 · 消防预警** | Playwright 自动采集告警、截图留证、生成 Excel 台账；公开版已脱敏 | [演示](https://ttl04.github.io/fire-alert-monitoring/) · [源码](https://github.com/TTL04/fire-alert-monitoring) |
